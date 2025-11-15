@@ -157,7 +157,7 @@ def chat_fn(user_message, chat_history):
 # ---------- Build Gradio interface ----------
 with gr.Blocks(title="Emotion Control Chatbot") as demo:
     gr.Markdown("## Emotion Control Chatbot\nA simple friendly bot to notice emotions and suggest short tools (breathing, grounding, reframe).")
-    chatbot = gr.Chatbot(elem_id="chatbot", label="Chat").style(height=400)
+    chatbot = gr.Chatbot(elem_id="chatbot", label="Chat", height=400)
     user_input = gr.Textbox(placeholder="Type how you feel or a short message... (try: 'I'm anxious', 'I am so happy', or 'breathe')", show_label=False)
     detected_label = gr.Label(value="Detected: none", label="Emotion Detection")
     with gr.Row():
@@ -173,4 +173,4 @@ with gr.Blocks(title="Emotion Control Chatbot") as demo:
 
 # Run app
 if __name__ == "__main__":
-    demo.launch(server_name="0.0.0.0", server_port=8080, share=False)
+    demo.launch(server_name="0.0.0.0", server_port=5000, share=False)
